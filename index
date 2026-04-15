@@ -496,19 +496,19 @@
 
     <header class="hero">
         <h1>A imagem do seu negócio começa no uniforme.</h1>
-        <p>Fardamento durável, confortável e com personalização exclusiva para restaurantes e hotéis em Setúbal. A sua equipa merece uniformes à altura do vosso negócio.</p>
+        <p>Fardamento durável, confortável e com personalização exclusiva para restaurantes e hotéis. A sua equipa merece uniformes à altura do vosso negócio.</p>
         <a href="#contacto" class="btn">Pedir Orçamento Gratuito</a>
     </header>
 
     <section id="sobre" class="bg-light">
         <div class="container about-grid">
             <div class="about-content">
-                <h2>Especialistas em Fardamento B2B na região de Setúbal</h2>
+                <h2>Especialistas em Fardamento</h2>
                 <p>Na <strong>Estamparia Setúbal</strong>, sabemos que a primeira impressão é a que fica. Um uniforme bem desenhado não apenas transmite profissionalismo, mas também une a equipa e reforça a sua marca.</p>
                 <p>O nosso foco é servir os donos e gerentes de restaurantes e hotéis que procuram soluções sem dores de cabeça. <em>Fardamento que representa a sua marca em cada detalhe.</em></p>
                 <ul class="about-features">
                     <li>Uniformes de alta qualidade e durabilidade</li>
-                    <li>Personalização premium (Bordado ou Impressão)</li>
+                    <li>Personalização premium (Apenas Etiquetas Estampadas)</li>
                     <li>Atendimento local e entrega rápida em Setúbal</li>
                     <li>Consultoria de estilo gratuita incluída</li>
                 </ul>
@@ -592,19 +592,19 @@
                     </thead>
                     <tbody>
                         <tr>
-                            <td>1 a 10 peças</td>
+                            <td>1 a 15 peças</td>
                             <td>Preço Base</td>
                         </tr>
                         <tr>
-                            <td>11 a 30 peças</td>
-                            <td>5% a 10% de Desconto</td>
+                            <td>16 a 50 peças</td>
+                            <td>5% a 8% de Desconto</td>
                         </tr>
                         <tr class="highlight-row">
-                            <td>31 a 60 peças <span class="highlight-badge">Mais Popular</span></td>
-                            <td>10% a 15% de Desconto</td>
+                            <td>51 a 80 peças <span class="highlight-badge">Mais Popular</span></td>
+                            <td>8% a 15% de Desconto</td>
                         </tr>
                         <tr>
-                            <td>Mais de 61 peças</td>
+                            <td>Mais de 81 peças</td>
                             <td>15% a 20% de Desconto</td>
                         </tr>
                     </tbody>
@@ -702,7 +702,7 @@
                 </div>
                 <div class="testimonial-card">
                     <p>Precisávamos de renovar os fardamentos da receção e housekeeping do nosso hotel com urgência antes da época alta. A Estamparia Setúbal foi impecável desde a maquete digital até à entrega rápida. Ganhámos um parceiro de confiança.</p>
-                    <div class="author">Margarida Soares<span>Diretora de Boutique Hotel, Azeitão</span></div>
+                    <div class="author">Margarida Soares<span>Diretora de Hotel, Palmela</span></div>
                 </div>
             </div>
         </div>
@@ -722,7 +722,7 @@
                             <i>📍</i><span>Setúbal e Região, Portugal</span>
                         </div>
                         <div class="info-item">
-                            <i>📞</i><span>+351 265 000 000</span>
+                            <i>📞</i><span>+351 938 419 730</span>
                         </div>
                         <div class="info-item">
                             <i>✉️</i><span>geral@estampariasetubal.pt</span>
@@ -761,7 +761,7 @@
 
     <footer>
         <div class="container">
-            <p>&copy; 2026 Estamparia Setúbal. Todos os direitos reservados. Fardamento Profissional para B2B.</p>
+            <p>&copy; 2026 Estamparia Setúbal. Todos os direitos reservados. Fardamento Profissional.</p>
         </div>
     </footer>
 
