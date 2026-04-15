@@ -1,0 +1,769 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Estamparia Setúbal | Fardamento Profissional para Hotelaria e Restauração</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;700;800&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+    
+    <style>
+        /* Variáveis de Cor e Tipografia */
+        :root {
+            --dark-blue: #1F4E79;
+            --medium-blue: #2E75B6;
+            --gold: #C9A84C;
+            --gold-hover: #b3923d;
+            --white: #FFFFFF;
+            --light-grey: #F5F5F5;
+            --text-dark: #333333;
+            --text-light: #666666;
+            
+            --font-heading: 'Montserrat', sans-serif;
+            --font-body: 'Open Sans', sans-serif;
+        }
+
+        /* Reset e Base */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: var(--font-body);
+            color: var(--text-dark);
+            line-height: 1.6;
+            background-color: var(--white);
+        }
+
+        h1, h2, h3, h4 {
+            font-family: var(--font-heading);
+            font-weight: 700;
+            color: var(--dark-blue);
+            margin-bottom: 1rem;
+        }
+
+        p {
+            margin-bottom: 1rem;
+        }
+
+        a {
+            text-decoration: none;
+        }
+
+        /* Layouts de Secção */
+        section {
+            padding: 80px 20px;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .bg-light {
+            background-color: var(--light-grey);
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 2.5rem;
+            margin-bottom: 3rem;
+            position: relative;
+        }
+
+        .section-title::after {
+            content: '';
+            display: block;
+            width: 80px;
+            height: 4px;
+            background-color: var(--gold);
+            margin: 15px auto 0;
+            border-radius: 2px;
+        }
+
+        /* Botões */
+        .btn {
+            display: inline-block;
+            background-color: var(--gold);
+            color: var(--white);
+            font-family: var(--font-heading);
+            font-weight: 700;
+            text-transform: uppercase;
+            padding: 15px 35px;
+            border-radius: 5px;
+            border: none;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+
+        .btn:hover {
+            background-color: var(--gold-hover);
+            transform: translateY(-2px);
+            box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+        }
+
+        .btn-outline {
+            background-color: transparent;
+            color: var(--medium-blue);
+            border: 2px solid var(--medium-blue);
+        }
+
+        .btn-outline:hover {
+            background-color: var(--medium-blue);
+            color: var(--white);
+        }
+
+        /* 1. HERO / CAPA */
+        .hero {
+            background: linear-gradient(135deg, rgba(31, 78, 121, 0.95) 0%, rgba(31, 78, 121, 0.8) 100%), url('https://images.unsplash.com/photo-1577219491135-ce391730fb2c?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80') center/cover;
+            color: var(--white);
+            text-align: center;
+            padding: 150px 20px;
+            min-height: 80vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .hero h1 {
+            color: var(--white);
+            font-size: 3.5rem;
+            font-weight: 800;
+            max-width: 900px;
+            margin-bottom: 1.5rem;
+            text-shadow: 0 2px 4px rgba(0,0,0,0.3);
+        }
+
+        .hero p {
+            font-size: 1.25rem;
+            font-weight: 400;
+            max-width: 700px;
+            margin-bottom: 2.5rem;
+        }
+
+        /* 2. SOBRE NÓS */
+        .about-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 50px;
+            align-items: center;
+        }
+
+        .about-content h2 {
+            font-size: 2rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .about-features {
+            list-style: none;
+            margin-top: 2rem;
+        }
+
+        .about-features li {
+            display: flex;
+            align-items: center;
+            margin-bottom: 15px;
+            font-weight: 600;
+            color: var(--dark-blue);
+        }
+
+        .about-features li::before {
+            content: '✓';
+            color: var(--gold);
+            font-size: 1.5rem;
+            margin-right: 15px;
+            font-weight: bold;
+        }
+
+        /* 3. CATÁLOGO DE PRODUTOS */
+        .product-category {
+            margin-bottom: 4rem;
+        }
+
+        .product-category h3 {
+            font-size: 1.8rem;
+            color: var(--medium-blue);
+            border-bottom: 2px solid var(--light-grey);
+            padding-bottom: 10px;
+            margin-bottom: 30px;
+        }
+
+        .grid-cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+        }
+
+        .card {
+            background: var(--white);
+            border-radius: 12px;
+            padding: 30px 20px;
+            text-align: center;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            border: 1px solid #eee;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+        }
+
+        .card-icon {
+            font-size: 3rem;
+            background: var(--light-grey);
+            width: 80px;
+            height: 80px;
+            line-height: 80px;
+            border-radius: 50%;
+            margin: 0 auto 20px;
+            color: var(--dark-blue);
+        }
+
+        .card h4 {
+            font-size: 1.25rem;
+            margin-bottom: 10px;
+        }
+
+        .card-price {
+            font-family: var(--font-heading);
+            font-size: 1.5rem;
+            color: var(--gold);
+            font-weight: 700;
+            margin: 15px 0;
+        }
+
+        /* 4. TABELA DE DESCONTOS */
+        .discount-wrapper {
+            background: var(--white);
+            border-radius: 12px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+            overflow: hidden;
+            margin: 0 auto;
+            max-width: 800px;
+        }
+
+        .discount-table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        .discount-table th {
+            background-color: var(--dark-blue);
+            color: var(--white);
+            font-family: var(--font-heading);
+            padding: 20px;
+            text-align: left;
+            font-size: 1.1rem;
+        }
+
+        .discount-table td {
+            padding: 20px;
+            border-bottom: 1px solid #eee;
+            color: var(--text-dark);
+            font-size: 1.1rem;
+        }
+
+        .discount-table tr:last-child td {
+            border-bottom: none;
+        }
+
+        .highlight-row {
+            background-color: rgba(201, 168, 76, 0.1);
+            position: relative;
+        }
+        
+        .highlight-row td {
+            font-weight: 700;
+            color: var(--dark-blue);
+        }
+
+        .highlight-badge {
+            position: absolute;
+            right: 20px;
+            top: 50%;
+            transform: translateY(-50%);
+            background: var(--gold);
+            color: var(--white);
+            font-size: 0.8rem;
+            padding: 4px 10px;
+            border-radius: 20px;
+            font-weight: bold;
+            text-transform: uppercase;
+        }
+
+        /* 5. PACOTES PRONTOS */
+        .package-list {
+            text-align: left;
+            margin: 20px 0;
+            padding-left: 20px;
+        }
+
+        .package-list li {
+            margin-bottom: 10px;
+            color: var(--text-light);
+        }
+
+        /* 6. PROCESSO DE ENCOMENDA */
+        .process-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 40px;
+            text-align: center;
+        }
+
+        .process-step {
+            position: relative;
+        }
+
+        .step-number {
+            width: 60px;
+            height: 60px;
+            background-color: var(--dark-blue);
+            color: var(--white);
+            font-family: var(--font-heading);
+            font-size: 1.5rem;
+            font-weight: 700;
+            line-height: 60px;
+            border-radius: 50%;
+            margin: 0 auto 20px;
+            box-shadow: 0 4px 10px rgba(31, 78, 121, 0.3);
+            border: 3px solid var(--white);
+        }
+
+        /* 7. TESTEMUNHOS */
+        .testimonial-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        .testimonial-card {
+            background: var(--light-grey);
+            padding: 40px 30px;
+            border-radius: 12px;
+            position: relative;
+            font-style: italic;
+        }
+
+        .testimonial-card::before {
+            content: '"';
+            font-family: var(--font-heading);
+            font-size: 5rem;
+            color: var(--gold);
+            opacity: 0.3;
+            position: absolute;
+            top: 10px;
+            left: 20px;
+        }
+
+        .author {
+            margin-top: 20px;
+            font-style: normal;
+            font-weight: 700;
+            color: var(--dark-blue);
+            font-family: var(--font-heading);
+        }
+        
+        .author span {
+            display: block;
+            font-weight: 400;
+            font-size: 0.9rem;
+            color: var(--text-light);
+            font-family: var(--font-body);
+        }
+
+        /* 8. CONTACTO / CTA FINAL */
+        .contact-section {
+            background-color: var(--dark-blue);
+            color: var(--white);
+        }
+
+        .contact-section h2, .contact-section p {
+            color: var(--white);
+        }
+
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1fr 1.5fr;
+            gap: 50px;
+            background: var(--white);
+            border-radius: 12px;
+            padding: 50px;
+            color: var(--text-dark);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+        }
+
+        .contact-info h3 {
+            color: var(--dark-blue);
+            margin-bottom: 20px;
+        }
+
+        .info-item {
+            display: flex;
+            align-items: center;
+            margin-bottom: 20px;
+            font-size: 1.1rem;
+        }
+
+        .info-item i {
+            font-size: 1.5rem;
+            color: var(--medium-blue);
+            margin-right: 15px;
+            width: 30px;
+            text-align: center;
+        }
+
+        .urgency-badge {
+            background: rgba(201, 168, 76, 0.15);
+            border-left: 4px solid var(--gold);
+            padding: 15px;
+            margin-top: 30px;
+            border-radius: 0 8px 8px 0;
+            font-weight: 600;
+            color: var(--dark-blue);
+        }
+
+        .contact-form {
+            display: grid;
+            gap: 20px;
+        }
+
+        .form-group input, .form-group textarea {
+            width: 100%;
+            padding: 15px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            font-family: var(--font-body);
+            font-size: 1rem;
+            transition: border-color 0.3s;
+        }
+
+        .form-group input:focus, .form-group textarea:focus {
+            outline: none;
+            border-color: var(--medium-blue);
+        }
+
+        .form-group textarea {
+            height: 120px;
+            resize: vertical;
+        }
+
+        footer {
+            background-color: #153654;
+            color: var(--white);
+            text-align: center;
+            padding: 20px;
+            font-size: 0.9rem;
+        }
+
+        /* Responsividade */
+        @media (max-width: 900px) {
+            .about-grid, .contact-grid {
+                grid-template-columns: 1fr;
+            }
+            .hero h1 {
+                font-size: 2.5rem;
+            }
+            .process-grid {
+                grid-template-columns: 1fr;
+                gap: 30px;
+            }
+            .highlight-badge {
+                position: relative;
+                display: inline-block;
+                top: 0;
+                transform: none;
+                margin-top: 10px;
+                right: 0;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header class="hero">
+        <h1>A imagem do seu negócio começa no uniforme.</h1>
+        <p>Fardamento durável, confortável e com personalização exclusiva para restaurantes e hotéis em Setúbal. A sua equipa merece uniformes à altura do vosso negócio.</p>
+        <a href="#contacto" class="btn">Pedir Orçamento Gratuito</a>
+    </header>
+
+    <section id="sobre" class="bg-light">
+        <div class="container about-grid">
+            <div class="about-content">
+                <h2>Especialistas em Fardamento B2B na região de Setúbal</h2>
+                <p>Na <strong>Estamparia Setúbal</strong>, sabemos que a primeira impressão é a que fica. Um uniforme bem desenhado não apenas transmite profissionalismo, mas também une a equipa e reforça a sua marca.</p>
+                <p>O nosso foco é servir os donos e gerentes de restaurantes e hotéis que procuram soluções sem dores de cabeça. <em>Fardamento que representa a sua marca em cada detalhe.</em></p>
+                <ul class="about-features">
+                    <li>Uniformes de alta qualidade e durabilidade</li>
+                    <li>Personalização premium (Bordado ou Impressão)</li>
+                    <li>Atendimento local e entrega rápida em Setúbal</li>
+                    <li>Consultoria de estilo gratuita incluída</li>
+                </ul>
+            </div>
+            <div class="about-image">
+                <div style="background: url('https://images.unsplash.com/photo-1556740758-90de374c12ad?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80') center/cover; height: 400px; border-radius: 12px; box-shadow: 0 10px 30px rgba(0,0,0,0.1);"></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="catalogo">
+        <div class="container">
+            <h2 class="section-title">O Nosso Catálogo</h2>
+
+            <div class="product-category">
+                <h3>Linha Restaurantes</h3>
+                <div class="grid-cards">
+                    <div class="card">
+                        <div class="card-icon">👕</div>
+                        <h4>T-shirt / Polo Personalizado</h4>
+                        <p>Conforto máximo para o dia a dia acelerado da sala e bar.</p>
+                        <div class="card-price">18 € <span style="font-size: 0.9rem; font-weight: normal; color: #666;">/peça</span></div>
+                        <p style="font-size: 0.85rem; color: #888;">Inclui logótipo no peito</p>
+                    </div>
+                    <div class="card">
+                        <div class="card-icon">🧑‍🍳</div>
+                        <h4>Avental Personalizado</h4>
+                        <p>Resistente a manchas, perfeito para cozinha e serviço de mesa.</p>
+                        <div class="card-price">22 € <span style="font-size: 0.9rem; font-weight: normal; color: #666;">/peça</span></div>
+                        <p style="font-size: 0.85rem; color: #888;">Bordado ou impressão</p>
+                    </div>
+                    <div class="card">
+                        <div class="card-icon">🧢</div>
+                        <h4>Boné com Logótipo</h4>
+                        <p>Acessório prático e higiénico, com a identidade do seu espaço.</p>
+                        <div class="card-price">12 € <span style="font-size: 0.9rem; font-weight: normal; color: #666;">/peça</span></div>
+                    </div>
+                    <div class="card">
+                        <div class="card-icon">🧥</div>
+                        <h4>Casaco / Colete</h4>
+                        <p>Toque premium para chefs, gerência ou serviço de esplanada.</p>
+                        <div class="card-price">45 € <span style="font-size: 0.9rem; font-weight: normal; color: #666;">/peça</span></div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="product-category">
+                <h3>Linha Hotéis</h3>
+                <div class="grid-cards">
+                    <div class="card">
+                        <div class="card-icon">🛎️</div>
+                        <h4>Camisa de Hotel</h4>
+                        <p>Elegância impecável para receção, eventos e concierges.</p>
+                        <div class="card-price">28 € <span style="font-size: 0.9rem; font-weight: normal; color: #666;">/peça</span></div>
+                        <p style="font-size: 0.85rem; color: #888;">Corte clássico, tecido respirável</p>
+                    </div>
+                    <div class="card">
+                        <div class="card-icon">🧹</div>
+                        <h4>Uniforme de Limpeza</h4>
+                        <p>Praticidade e mobilidade total para as equipas de andares (Housekeeping).</p>
+                        <div class="card-price">20 € <span style="font-size: 0.9rem; font-weight: normal; color: #666;">/peça</span></div>
+                        <p style="font-size: 0.85rem; color: #888;">Conjunto túnica e calça flexível</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="descontos" class="bg-light">
+        <div class="container">
+            <h2 class="section-title">Descontos por Volume</h2>
+            <p style="text-align: center; max-width: 600px; margin: 0 auto 40px;">Crescer a sua equipa tem vantagens. Oferecemos descontos progressivos para garantir que toda a equipa veste a camisola, ao melhor preço.</p>
+            
+            <div class="discount-wrapper">
+                <table class="discount-table">
+                    <thead>
+                        <tr>
+                            <th>Quantidade</th>
+                            <th>Desconto Aplicado</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>1 a 10 peças</td>
+                            <td>Preço Base</td>
+                        </tr>
+                        <tr>
+                            <td>11 a 30 peças</td>
+                            <td>5% a 10% de Desconto</td>
+                        </tr>
+                        <tr class="highlight-row">
+                            <td>31 a 60 peças <span class="highlight-badge">Mais Popular</span></td>
+                            <td>10% a 15% de Desconto</td>
+                        </tr>
+                        <tr>
+                            <td>Mais de 61 peças</td>
+                            <td>15% a 20% de Desconto</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <section id="pacotes">
+        <div class="container">
+            <h2 class="section-title">Pacotes Prontos a Vestir</h2>
+            <div class="grid-cards">
+                
+                <div class="card">
+                    <h4>Pacote Cozinha</h4>
+                    <p style="font-size: 0.9rem; color: #666;">Tudo o que os seus chefs precisam para brilhar ao fogão.</p>
+                    <ul class="package-list">
+                        <li>✓ Aventais resistentes</li>
+                        <li>✓ Gorros / Bandanas</li>
+                        <li>✓ T-shirts respiráveis</li>
+                    </ul>
+                    <a href="#contacto" class="btn btn-outline" style="width: 100%; margin-top: 15px;">Pedir Este Pacote</a>
+                </div>
+
+                <div class="card">
+                    <h4>Pacote Sala</h4>
+                    <p style="font-size: 0.9rem; color: #666;">Apresentação irrepreensível para os empregados de mesa.</p>
+                    <ul class="package-list">
+                        <li>✓ Camisas ou Polos</li>
+                        <li>✓ Aventais de cintura</li>
+                        <li>✓ Coletes elegantes</li>
+                    </ul>
+                    <a href="#contacto" class="btn btn-outline" style="width: 100%; margin-top: 15px;">Pedir Este Pacote</a>
+                </div>
+
+                <div class="card">
+                    <h4>Pacote Receção Hotel</h4>
+                    <p style="font-size: 0.9rem; color: #666;">O primeiro sorriso do seu hotel, vestido a rigor.</p>
+                    <ul class="package-list">
+                        <li>✓ Camisas premium</li>
+                        <li>✓ Fatos / Blazers</li>
+                        <li>✓ Lenços / Gravatas com logótipo</li>
+                    </ul>
+                    <a href="#contacto" class="btn btn-outline" style="width: 100%; margin-top: 15px;">Pedir Este Pacote</a>
+                </div>
+
+                <div class="card">
+                    <h4>Pacote Housekeeping</h4>
+                    <p style="font-size: 0.9rem; color: #666;">Conforto e eficiência para as equipas de limpeza.</p>
+                    <ul class="package-list">
+                        <li>✓ Túnicas práticas</li>
+                        <li>✓ Calças com mobilidade</li>
+                        <li>✓ Calçado adequado (opcional)</li>
+                    </ul>
+                    <a href="#contacto" class="btn btn-outline" style="width: 100%; margin-top: 15px;">Pedir Este Pacote</a>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="processo" class="bg-light">
+        <div class="container">
+            <h2 class="section-title">Do Design à Entrega — Tratamos de Tudo</h2>
+            
+            <div class="process-grid">
+                <div class="process-step">
+                    <div class="step-number">1</div>
+                    <h3>Contacto & Consultoria</h3>
+                    <p>Falamos sobre as necessidades do seu negócio. Oferecemos <strong>consultoria de estilo gratuita</strong> na primeira encomenda para escolher as melhores peças e materiais.</p>
+                </div>
+                
+                <div class="process-step">
+                    <div class="step-number">2</div>
+                    <h3>Aprovação do Design</h3>
+                    <p>Criamos um <strong>mockup digital</strong> (simulação visual) do seu uniforme personalizado. Só avançamos após a sua aprovação total. Sem surpresas.</p>
+                </div>
+                
+                <div class="process-step">
+                    <div class="step-number">3</div>
+                    <h3>Produção & Entrega</h3>
+                    <p>Produzimos com máxima qualidade e garantimos <strong>entrega rápida local</strong> em Setúbal e região. Opções de urgência disponíveis.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="testemunhos">
+        <div class="container">
+            <h2 class="section-title">O que dizem os nossos clientes</h2>
+            <div class="testimonial-grid">
+                <div class="testimonial-card">
+                    <p>A qualidade dos aventais superou as expectativas. A personalização do nosso logótipo ficou perfeita e, mesmo após dezenas de lavagens industriais, continuam como novos. O serviço de entrega diretamente no restaurante foi uma grande ajuda.</p>
+                    <div class="author">João Ribeiro<span>Gerente de Restaurante, Setúbal</span></div>
+                </div>
+                <div class="testimonial-card">
+                    <p>Precisávamos de renovar os fardamentos da receção e housekeeping do nosso hotel com urgência antes da época alta. A Estamparia Setúbal foi impecável desde a maquete digital até à entrega rápida. Ganhámos um parceiro de confiança.</p>
+                    <div class="author">Margarida Soares<span>Diretora de Boutique Hotel, Azeitão</span></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contacto" class="contact-section">
+        <div class="container">
+            <h2 class="section-title" style="color: var(--white);">Pronto para vestir a camisola?</h2>
+            
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <h3>Fale Connosco</h3>
+                    <p>Tem dúvidas ou quer encomendar? A nossa equipa está pronta para ajudar a encontrar a solução ideal para o seu espaço.</p>
+                    
+                    <div style="margin-top: 30px;">
+                        <div class="info-item">
+                            <i>📍</i><span>Setúbal e Região, Portugal</span>
+                        </div>
+                        <div class="info-item">
+                            <i>📞</i><span>+351 265 000 000</span>
+                        </div>
+                        <div class="info-item">
+                            <i>✉️</i><span>geral@estampariasetubal.pt</span>
+                        </div>
+                    </div>
+
+                    <div class="urgency-badge">
+                        ⚡ Peça o seu orçamento hoje — resposta em menos de 24 horas!
+                    </div>
+                </div>
+
+                <div class="contact-form-container">
+                    <form class="contact-form" action="https://formwit.com/api/s/019d9292-63b9-7000-9da6-10818f45adcf" method="POST">
+                        <div class="form-group">
+                            <input type="text" name="nome" placeholder="O seu Nome completo" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="text" name="empresa" placeholder="Nome do Restaurante / Hotel" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="tel" name="telefone" placeholder="O seu Telefone" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" name="email" placeholder="O seu Email" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea name="mensagem" placeholder="Diga-nos o que procura (ex: Preciso de 20 aventais e 15 t-shirts com logótipo...)" required></textarea>
+                        </div>
+                        <button type="submit" class="btn" style="width: 100%;">Solicitar Orçamento Gratuito</button>
+                    </form>
+                    <p style="font-size: 0.8rem; color: #888; margin-top: 15px; text-align: center;">Também oferecemos contratos de reposição anual com condições exclusivas e envio de amostras gratuitas para novos clientes. Pergunte-nos como!</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Estamparia Setúbal. Todos os direitos reservados. Fardamento Profissional para B2B.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
